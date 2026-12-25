@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} · {{ site.title }}</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 17px/1.55 -apple-system, system-ui, sans-serif; max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  nav { display: flex; gap: 1.25rem; margin-bottom: 2.5rem; }
+  h1 { font-size: 2rem; line-height: 1.2; }
+  h2 { font-size: 1.3rem; margin-top: 2.25rem; }
+  li { margin: .35rem 0; }
+  code { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<nav><a href="{{ '/' | relative_url }}">Support</a><a href="{{ '/privacy' | relative_url }}">Privacy policy</a></nav>
+<main>
+{{ content }}
+</main>
+</body>
+</html>
