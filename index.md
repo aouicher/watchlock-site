@@ -13,7 +13,8 @@ WatchLock locks your Mac when you walk away with your Apple Watch or iPhone. It 
 2. Hold your iPhone or Apple Watch against the Mac, unlocked and with its screen on, then confirm it's yours.
 3. In System Settings › Lock Screen, set **Require password after screen saver begins or display is turned off** to **Immediately**.
 4. In WatchLock, click **Test**: the Mac should ask for your password.
-5. In Settings, click **Measure** and walk to where the Mac should lock.
+5. Click **Start Free Trial**: automatic locking is free for 14 days.
+6. In Settings, click **Measure** and walk to where the Mac should lock.
 
 ## Common questions
 
@@ -30,7 +31,13 @@ Measure the distance again from the right spot, or choose a longer lock delay.
 Turn WatchLock on in System Settings › Privacy & Security › Bluetooth, then open it again.
 
 **The menu bar shows a warning sign.**
-The last lock failed, or none was tested yet. Open WatchLock and click **Test**.
+The last lock failed, none was tested yet, or your trial has ended. Open WatchLock: the bottom of the window says which, and what to do.
+
+**What happens after the trial?**
+Automatic locking stops until you buy WatchLock, once, with no subscription. The radar and **Lock Now** stay free.
+
+**I already bought WatchLock.**
+Use the same Apple Account, then click **Restore** in WatchLock's settings. Refunds are handled by Apple at [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
 **Can WatchLock unlock my Mac?**
 No. Unlocking stays with macOS: Apple Watch, Touch ID or your password.

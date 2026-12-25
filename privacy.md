@@ -7,15 +7,16 @@ layout: default
 
 Last updated: December 25, 2026
 
-WatchLock collects no personal data. It has no account, no ads and no analytics, and it never connects to the internet.
+WatchLock collects no personal data. It has no account, no ads and no analytics. It sends nothing over the internet itself: macOS only contacts the App Store for the price, the free trial and the purchase.
 
 ## What stays on your Mac
 
 - **The devices you choose**: their names and Bluetooth identifiers, to recognize them.
 - **Your settings**: the lock distance, the lock delay and the other choices you make in the app.
+- **Your trial and purchase**: when the trial started, and whether you bought WatchLock.
 - **A technical log**: the names, signal strength and estimated distance of your lock devices, written to the macOS system log. It includes the other nearby devices only if you turn on "Log every nearby device". macOS deletes old entries by itself.
 
-None of it is sent to us or to anyone else.
+WatchLock sends none of it to us or to anyone else. Apple also keeps its own record of your trial and purchase.
 
 ## Bluetooth
 
